@@ -1,5 +1,5 @@
 const animatedSections = document.querySelectorAll(
-  ".hero-copy, .hero-visual, .logos-strip div, .slab-card, .feature-card, .timeline-step, .audience-list article, .cta-copy, .contact-card"
+  ".hero-copy, .hero-visual, .logos-strip div, .slab-card, .feature-card, .timeline-step, .audience-list article, .cta-copy, .contact-card, .market-lines article, .legal-card"
 );
 
 animatedSections.forEach((node) => {

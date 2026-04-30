@@ -3,12 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CepMind | 2. El Telefon Ticareti İçin İşletme Yazılımı</title>
+    <title>CepMind | Telefoncular Icin Stok, Havuz ve Teklif Yonetimi</title>
     <meta
       name="description"
-      content="CepMind, 2. el telefon dükkanı sahipleri ve çalışanları için stok, alım-satım, havuz, teklif, rapor ve fiyat sınırı yönetimini tek yerde toplar."
+      content="CepMind, telefon ticareti yapan isletmeler icin stok, satis, havuz, teklif, rapor ve fiyat limiti yonetimini tek uygulamada toplar."
     />
-    <link rel="icon" type="image/png" href="./assets/icon-whatsapp.png" />
+    <link rel="icon" type="image/png" href="./assets/icon-cepmind-store.png" />
+    <link rel="apple-touch-icon" href="./assets/icon-cepmind-store.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -18,18 +19,21 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
+    <div class="orb orb-one"></div>
+    <div class="orb orb-two"></div>
+
     <div class="page-shell">
       <header class="topbar">
-        <a href="#hero" class="brand">
-          <img src="./assets/icon-whatsapp.png" alt="CepMind logo" class="brand-mark" />
+        <a href="#hero" class="brand" aria-label="CepMind ana sayfa">
+          <img src="./assets/icon-cepmind-store.png" alt="CepMind logo" class="brand-mark" />
           <span>CepMind</span>
         </a>
 
-        <nav class="nav">
-          <a href="#cozum">Çözüm</a>
-          <a href="#ozellikler">Özellikler</a>
-          <a href="#akisi">Akış</a>
-          <a href="#iletisim">İletişim</a>
+        <nav class="nav" aria-label="Ana menu">
+          <a href="#cozum">Cozum</a>
+          <a href="#ozellikler">Ozellikler</a>
+          <a href="#akisi">Akis</a>
+          <a href="#iletisim">Iletisim</a>
         </nav>
 
         <a href="#iletisim" class="button button-ghost">Demo Talep Et</a>
@@ -40,225 +44,221 @@
           <div class="hero-copy">
             <div class="eyebrow">
               <span class="eyebrow-dot"></span>
-              2. el telefon ticareti için geliştirilmiş operasyon sistemi
+              Telefoncular icin operasyon ve market sistemi
             </div>
 
-            <h1>Stoktan havuza, rapordan fiyat limitlerine kadar dükkanınızı tek merkezden yönetin.</h1>
+            <h1>Telefon stokunu, teklifleri ve dukkani tek merkezden yonet.</h1>
 
             <p class="hero-text">
-              CepMind; telefon, aksesuar ve Apple ürün hareketlerini kaydeden, alım-satım süreçlerini
-              netleştiren, ekip içi düzeni koruyan ve dükkana anlık görünürlük kazandıran mobil odaklı
-              bir işletme yazılımıdır.
+              CepMind; telefon, Apple urunleri ve aksesuar kayitlarini duzenleyen, havuz ve teklif
+              akisini hizlandiran, dukkana anlik gorunurluk kazandiran mobil odakli isletme yazilimidir.
             </p>
 
             <div class="hero-actions">
-              <a href="#iletisim" class="button button-primary">Demo Sürecini Başlatalım</a>
-              <a href="#ozellikler" class="button button-secondary">Özellikleri İncele</a>
+              <a href="#iletisim" class="button button-primary">Demo Surecini Baslatalim</a>
+              <a href="#ozellikler" class="button button-secondary">Ozellikleri Incele</a>
             </div>
 
-            <ul class="hero-points">
-              <li>Telefon, aksesuar ve diğer Apple ürünleri tek düzende</li>
-              <li>Çalışan akışlarında kontrol ve fiyat sınırı görünürlüğü</li>
-              <li>Hızlı stok, teklif, takip ve rapor deneyimi</li>
-            </ul>
+            <div class="trust-row" aria-label="CepMind temel degerleri">
+              <span>Stok</span>
+              <span>Havuz</span>
+              <span>Teklif</span>
+              <span>Rapor</span>
+            </div>
           </div>
 
           <div class="hero-visual">
-            <div class="device-frame">
-              <div class="device-status">
-                <span>Canlı Operasyon</span>
-                <span class="live-pill">Aktif</span>
-              </div>
+            <div class="visual-card">
+              <img src="./assets/icon-cepmind-store.png" alt="CepMind uygulama ikonu" class="hero-icon" />
 
-              <div class="device-card accent">
+              <div class="panel panel-main">
                 <div>
-                  <p class="device-label">Bugun</p>
-                  <strong>32 yeni kayıt</strong>
+                  <span class="panel-label">Bugunku akis</span>
+                  <strong>32 yeni urun</strong>
                 </div>
-                <span>+18%</span>
+                <span class="trend-pill">+18%</span>
               </div>
 
-              <div class="device-grid">
-                <article class="mini-card">
-                  <p>Stok</p>
-                  <strong>Telefonlar</strong>
-                  <span>Renk + hafıza bazlı takip</span>
+              <div class="market-lines">
+                <article>
+                  <span class="line-dot cyan"></span>
+                  <div>
+                    <strong>iPhone 15 Pro</strong>
+                    <p>Havuzda 4 teklif</p>
+                  </div>
+                  <b>56.000 TL</b>
                 </article>
-
-                <article class="mini-card">
-                  <p>Profil</p>
-                  <strong>Fiyat Limitleri</strong>
-                  <span>Maksimum alış, minimum satış kontrolü</span>
+                <article>
+                  <span class="line-dot gold"></span>
+                  <div>
+                    <strong>Apple Watch</strong>
+                    <p>Stokta takipte</p>
+                  </div>
+                  <b>8 adet</b>
                 </article>
-
-                <article class="mini-card">
-                  <p>Havuz</p>
-                  <strong>Teklifler</strong>
-                  <span>Arama, filtreleme ve hızlı akış</span>
-                </article>
-
-                <article class="mini-card">
-                  <p>Rapor</p>
-                  <strong>Net Görünüm</strong>
-                  <span>Günlük performans ve hareketler</span>
+                <article>
+                  <span class="line-dot blue"></span>
+                  <div>
+                    <strong>Fiyat limiti</strong>
+                    <p>Alis ve satis kontrolu</p>
+                  </div>
+                  <b>Aktif</b>
                 </article>
               </div>
-
-              <img src="./assets/adaptive-icon-whatsapp.png" alt="CepMind uygulama ikonu" class="floating-mark" />
             </div>
           </div>
         </section>
 
         <section class="logos-strip" aria-label="Urun degeri">
-          <div>Mağaza sahibi için netlik</div>
-          <div>Çalışan için hızlı akış</div>
-          <div>Stok için düzen</div>
-          <div>Raporlar için güvenilir veri</div>
+          <div>Magaza sahibi icin netlik</div>
+          <div>Calisan icin hizli akis</div>
+          <div>Stok icin duzen</div>
+          <div>Teklifler icin guvenilir veri</div>
         </section>
 
         <section class="section" id="cozum">
           <div class="section-heading">
-            <span class="section-tag">Ne Yapıyoruz</span>
-            <h2>CepMind, dükkandaki dağınık işlemleri tek bir iş akışına çevirir.</h2>
+            <span class="section-tag">Ne Yapiyoruz</span>
+            <h2>Dagitilmis dukkani tek bir is akisi haline getiriyoruz.</h2>
             <p>
-              2. el telefon ticaretinde en zor kısım sadece ürünü bulmak değil; stok, fiyat, personel ve
-              takip sürecini aynı anda düzenli yürütmektir. CepMind tam burada devreye girer.
+              Telefon ticaretinde sorun sadece urun eklemek degil; model, renk, hafiza, fiyat, personel,
+              teklif ve rapor bilgisini ayni anda kontrol edebilmektir. CepMind bu parcalari tek sistemde toplar.
             </p>
           </div>
 
           <div class="feature-slab">
             <article class="slab-card">
               <span class="slab-number">01</span>
-              <h3>Kaydı hızlandırır</h3>
-              <p>Telefon modeli, hafıza, renk, IMEI, belge ve müşteri bilgisini kontrollü şekilde kaydeder.</p>
+              <h3>Kaydi hizlandirir</h3>
+              <p>Telefon, Apple urunu ve aksesuar kayitlari adim adim ilerler; eksik bilgiyle islem yapma riski azalir.</p>
             </article>
             <article class="slab-card">
               <span class="slab-number">02</span>
-              <h3>Ekibi aynı kurala bağlar</h3>
-              <p>Mağaza sahibinin belirlediği fiyat sınırları, ekip tarafında işlem anında görünür hale gelir.</p>
+              <h3>Ekibi ayni kurala baglar</h3>
+              <p>Dukkan sahibinin belirledigi fiyat limitleri ve is kurallari calisan tarafinda gorunur hale gelir.</p>
             </article>
             <article class="slab-card">
               <span class="slab-number">03</span>
-              <h3>Veriyi anlamlı kılar</h3>
-              <p>Son eklenenler, satılanlar, teklifler ve rapor ekranları ile günü hissederek yönetmeyi sağlar.</p>
+              <h3>Teklifi takip edilebilir yapar</h3>
+              <p>Havuz ilanlari, gelen-giden teklifler ve karsi teklifler tek ekranda daha anlasilir hale gelir.</p>
             </article>
           </div>
         </section>
 
         <section class="section section-dark" id="ozellikler">
           <div class="section-heading">
-            <span class="section-tag">Özellikler</span>
-            <h2>Gerçek dükkandaki ihtiyaçlara göre şekillenmiş modüller</h2>
+            <span class="section-tag">Ozellikler</span>
+            <h2>Telefoncularin gercek gunluk akisina gore tasarlanmis moduller</h2>
           </div>
 
           <div class="features-grid">
             <article class="feature-card">
-              <h3>Telefon ve aksesuar stok yönetimi</h3>
-              <p>Telefonlar, aksesuarlar ve diğer Apple ürünleri farklı akışlarla düzenli şekilde tutulur.</p>
+              <h3>Telefon ve Apple urun stoklari</h3>
+              <p>Telefon, iPad, MacBook, Apple Watch, AirPods ve aksesuar akislari ayrik ama tutarli duzende tutulur.</p>
             </article>
             <article class="feature-card">
-              <h3>Model, renk ve hafıza bazlı fiyat sınırları</h3>
-              <p>Profil tarafında iPhone listesi üzerinden maksimum alış ve minimum satış limitleri tanımlanabilir.</p>
+              <h3>Model, renk ve hafiza bazli limitler</h3>
+              <p>Alis ve satis fiyat sinirlari urun varyantina gore belirlenebilir, ekip islem aninda dogru bilgiyi gorur.</p>
             </article>
             <article class="feature-card">
               <h3>Havuz ve teklif sistemi</h3>
-              <p>Ürün arama, teklif gönderme, filtreleme ve takip akışlarını ekip içi koordinasyonla birleştirir.</p>
+              <p>Dukkanlar ilanlari arayabilir, teklif gonderebilir, karsi teklifleri yonetebilir ve akisi takip edebilir.</p>
             </article>
             <article class="feature-card">
-              <h3>Satılanlar ve son eklenenler görünürlüğü</h3>
-              <p>Yalnızca stokta olanları değil, hangi ürünün ne zaman satıldığını da anlamlı şekilde sunar.</p>
+              <h3>Satilanlar ve son eklenenler</h3>
+              <p>Sadece stok degil; satilan urunler, aksesuar satislari ve son hareketler de daha net gorunur.</p>
             </article>
             <article class="feature-card">
-              <h3>Çalışan odaklı operasyon mantığı</h3>
-              <p>Sahip ve çalışan rolleri arasında kontrollü ama hızlı bir işleyiş kurulmasına yardım eder.</p>
+              <h3>Rol bazli isleyis</h3>
+              <p>Sahip ve calisan rolleri farkli yetkilerle calisir; kritik islemler daha kontrollu ilerler.</p>
             </article>
             <article class="feature-card">
-              <h3>Mobilde kullanıma uygun hızlı deneyim</h3>
-              <p>Klavye, arama, filtre ve yenileme gibi detaylar, gerçek saha kullanımı düşünülerek ele alınmıştır.</p>
+              <h3>Rapor ve analiz</h3>
+              <p>Gunluk operasyon, satis ve stok hareketleri dukkani daha bilincli yonetmek icin ozetlenir.</p>
             </article>
           </div>
         </section>
 
         <section class="section" id="akisi">
           <div class="section-heading">
-            <span class="section-tag">Nasıl Çalışır</span>
-            <h2>Uygulama, dükkandaki günlük akışa uyum sağlar</h2>
+            <span class="section-tag">Nasil Calisir</span>
+            <h2>Uygulama, dukkandaki gunluk hareketi sade adimlara ayirir.</h2>
           </div>
 
           <div class="timeline">
             <article class="timeline-step">
               <span>Adim 1</span>
-              <h3>Ürün girilir</h3>
-              <p>Telefon ya da aksesuar, gerekli tüm temel alanlarla sisteme eklenir.</p>
+              <h3>Urun girilir</h3>
+              <p>Marka, model, renk, hafiza, IMEI, fotograf ve fiyat bilgisi kontrollu sekilde eklenir.</p>
             </article>
             <article class="timeline-step">
               <span>Adim 2</span>
-              <h3>Kurallar görünür olur</h3>
-              <p>Mağaza sahibinin fiyat limitleri ve iş akış kuralları ekip tarafında yönlendirici hale gelir.</p>
+              <h3>Kurallar gorunur olur</h3>
+              <p>Fiyat limitleri ve dukkana ait operasyon kurallari calisan akisini yonlendirir.</p>
             </article>
             <article class="timeline-step">
               <span>Adim 3</span>
-              <h3>Teklif, takip ve satış yönetilir</h3>
-              <p>Havuz, takip ve satış ekranları sayesinde bilgi dağınığı yerine net bir operasyon oluşur.</p>
+              <h3>Havuz ve teklif yonetilir</h3>
+              <p>Urun havuza eklenir, teklif alinir, karsi teklif verilir ve sonuc takip edilir.</p>
             </article>
             <article class="timeline-step">
               <span>Adim 4</span>
               <h3>Raporla karar verilir</h3>
-              <p>Gün sonunda neyin eklendiği, neyin satıldığı ve neyin dikkat gerektirdiği daha net görülür.</p>
+              <p>Gun sonunda satilan, eklenen, bekleyen ve dikkat isteyen hareketler tek bakista gorulur.</p>
             </article>
           </div>
         </section>
 
         <section class="section section-split">
           <div class="split-copy">
-            <span class="section-tag">Kimler İçin</span>
-            <h2>Mağaza sahibi de çalışan da aynı sistemde daha düzenli hareket eder.</h2>
+            <span class="section-tag">Kimler Icin</span>
+            <h2>Telefon ticareti yapan ekipler icin daha sakin, daha kontrollu bir sistem.</h2>
             <p>
-              CepMind, yalnızca stok tutmak için değil; dükkanda herkesin aynı veriye bakmasını, aynı
-              mantıkla hareket etmesini ve sürecin daha az dağınık ilerlemesini sağlamak için tasarlandı.
+              CepMind, tek dukkandan coklu ekibe giden yolda veriyi dagitmadan calismak isteyen isletmeler
+              icin tasarlandi. Herkes ayni bilgiye bakar, is akisi daha az yorucu olur.
             </p>
           </div>
 
           <div class="audience-list">
             <article>
-              <h3>Dükkan sahipleri</h3>
-              <p>Stoğu, fiyat politikasını ve ekip hareketlerini daha net görmek isteyenler için.</p>
+              <h3>Dukkan sahipleri</h3>
+              <p>Stogu, fiyat politikasini, calisan hareketlerini ve teklif akisini daha net gormek isteyenler icin.</p>
             </article>
             <article>
-              <h3>Mağaza çalışanları</h3>
-              <p>Karar anında doğru bilgiye ulaşıp daha hızlı ve hatasız çalışmak isteyen ekipler için.</p>
+              <h3>Magaza calisanlari</h3>
+              <p>Urun eklerken, satis girerken veya teklif yaparken daha hizli ve daha az hatali ilerlemek isteyen ekipler icin.</p>
             </article>
             <article>
-              <h3>Büyümek isteyen yapılar</h3>
-              <p>Tek dükkandan daha sistemli, tekrarlanabilir ve ölçeklenebilir operasyona geçmek isteyenler için.</p>
+              <h3>Buyumek isteyen yapilar</h3>
+              <p>Tek dukkandan daha sistemli, tekrarlanabilir ve olceklenebilir operasyona gecmek isteyenler icin.</p>
             </article>
           </div>
         </section>
 
         <section class="section cta-band" id="iletisim">
           <div class="cta-copy">
-            <span class="section-tag">Sonraki Adım</span>
-            <h2>CepMind.com üzerinden ürünü güçlü bir şekilde anlatan bir vitrin yayınlayabiliriz.</h2>
+            <span class="section-tag">Sonraki Adim</span>
+            <h2>CepMind'i dukkana uygun sekilde birlikte kuralim.</h2>
             <p>
-              Bu sayfa; markayı anlatmak, güven vermek, demo toplamak ve uygulamayı daha profesyonel
-              göstermek için temel bir çıkış noktası olarak hazırlandı.
+              Demo, kurulum veya App Store sureciyle ilgili bilgi almak icin iletisim birakin. CepMind.com,
+              urunun resmi destek ve gizlilik merkezi olarak da kullanilir.
             </p>
           </div>
 
           <form class="contact-card">
             <label>
-              İşletme / Dükkan adı
-              <input type="text" placeholder="Örnek: Ankara GSM" />
+              Isletme / Dukkan adi
+              <input type="text" placeholder="Ornek: Ankara GSM" />
             </label>
             <label>
-              İletişim numarası
+              Iletisim numarasi
               <input type="tel" placeholder="05xx xxx xx xx" />
             </label>
             <label>
               Not
-              <textarea rows="4" placeholder="Demo, kurulum veya detaylı bilgi talebinizi yazın"></textarea>
+              <textarea rows="4" placeholder="Demo, kurulum veya detayli bilgi talebinizi yazin"></textarea>
             </label>
-            <button type="button" class="button button-primary button-full">Demo Talebi Gönder</button>
+            <button type="button" class="button button-primary button-full">Demo Talebi Gonder</button>
           </form>
         </section>
       </main>
@@ -266,12 +266,13 @@
       <footer class="footer">
         <div>
           <strong>CepMind</strong>
-          <p>2. el telefon ticareti için daha düzenli, daha hızlı ve daha görünür iş akışları.</p>
+          <p>Telefon ticareti icin stok, havuz, teklif ve rapor yonetimi.</p>
         </div>
         <div class="footer-links">
           <a href="#hero">Ana Sayfa</a>
-          <a href="#ozellikler">Özellikler</a>
-          <a href="#iletisim">İletişim</a>
+          <a href="#ozellikler">Ozellikler</a>
+          <a href="./privacy.html">Gizlilik Politikasi</a>
+          <a href="#iletisim">Iletisim</a>
         </div>
       </footer>
     </div>
